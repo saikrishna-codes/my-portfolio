@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> My Portfolio </title>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+
+            }
+            body {
+                font-family:Arial,sans-serif;
+                background: #f5f5f5;
+
+            }
+
+            nav {
+                background:#111;
+                color:white;
+                padding:15px;
+                display: flex;
+                justify-content: space-between;
+
+
+            }
+
+             nav a {
+                color:white;
+                text-decoration: none;
+                margin: 15px;
+            }
+             section {
+                padding: 50px 20px;
+                text-align: center;
+             }
+
+             .projects {
+                display:flex;
+                justify-content: center;
+                gap:20px;
+                flex-wrap: wrap;
+
+             }
+             .project{
+                background: white;
+                padding: 20px;
+                width: 280px;
+                border-radius: 10px;
+                box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+             }
+             .button {
+                display: inline-block;
+                margin-top: 10px;
+                padding: 8px 12px;
+                background: green;
+                color:white;
+                text-decoration: none;
+
+             }   
+             
+
+        </style>
+
+    </head>
+    <body>
+
+        <nav>
+            <h2>SAI KRISHNA</h2>
+
+            <div>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">contact</a>
+            </div>
+        </nav>
+
+        <section id="about">
+            <h2>About me</h2>
+           
+            <p>I am a B.Sc Computer Science graduate learning frontend development and building web projects using HTML, CSS and JavaScript.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>HTML, CSS, JavaScript</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+
+                <!--sample image source-->
+                <img src="todo1.png" width="100%"> 
+
+                <h3> To-Do App</h3>
+                <p>a simple task manager, with add, delete and save features</p>
+
+                <!--project link-->
+                <a href="todolist.html" target="_blank" class="button">View Project</a>
+            </div>
+        </div>
+            
+        </section>
+
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <p>E-Mail address:-saikrishna9381610722@gmail.com</p>
+
+            <p>
+                <a href="https://github.com/saikrishna-codes" target ="_blank">GitHub Code</a>
+            </p>
+            
+        </section>
+
+    </body>
+    </html>
